@@ -1,0 +1,48 @@
+{
+  "meta": {
+    "python": "3.12.14",
+    "platform": "Windows-11-10.0.22631-SP0",
+    "numpy": "2.2.6",
+    "scipy": "1.16.3",
+    "engine_dir": "D:\\DSH666\\poidh-bounty\\preview-v0.1.0\\engines\\six-engine-preview",
+    "engine_import": "D:\\DSH666\\poidh-bounty\\preview-v0.1.0\\engines\\six-engine-preview\\regret_matching.py"
+  },
+  "E1_regret_certificate_oracle": {
+    "experiment": "E1 regret_matching bounds vs independent HiGHS LP",
+    "seed": 12345,
+    "games_requested": 500,
+    "games_tested": 500,
+    "exceptions_during_generation": 0,
+    "certificate_violations": 0,
+    "max_duality_gap_seen": 3087029.3664959352,
+    "elapsed_s": 7.79,
+    "scales": [
+      1,
+      3,
+      10,
+      100,
+      1000,
+      100000.0,
+      10000000.0
+    ],
+    "steps_per_game": 2000,
+    "violating_games": []
+  },
+  "E2_queue_exact_ulp": {
+    "experiment": "E2 queue_mm1 exact Fraction audit",
+    "seed": 20261229,
+    "ulp_pairs_tested": 200000,
+    "stability_or_moment_mismatches": 0,
+    "mismatch_examples": [],
+    "random_rate_pairs_tested": 20000,
+    "max_relative_error_Wq": 2.8631009115568004e-16,
+    "worst_case": {
+      "a": 8.39531748256819,
+      "m": 133807.13068260957,
+      "engine_wq": 4.689276677462962e-10,
+      "exact_wq_float": 4.689276677462963e-10,
+      "rel_err": 2.8631009115568004e-16
+    },
+    "elapsed_s": 0.6
+  }
+}
