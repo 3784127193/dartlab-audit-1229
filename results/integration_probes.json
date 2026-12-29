@@ -1,0 +1,91 @@
+[
+  {
+    "probe": "queue: numpy.float64 rates",
+    "outcome": "raised",
+    "exc": "ValueError",
+    "msg": "Invalid arrival_rate"
+  },
+  {
+    "probe": "queue: numpy.int64 rates",
+    "outcome": "raised",
+    "exc": "ValueError",
+    "msg": "Invalid arrival_rate"
+  },
+  {
+    "probe": "regret: numpy matrix values",
+    "outcome": "raised",
+    "exc": "ValueError",
+    "msg": "Expected a finite numeric vector with magnitude at most 1e9"
+  },
+  {
+    "probe": "regret: numpy.int64 steps",
+    "outcome": "raised",
+    "exc": "ValueError",
+    "msg": "Invalid game input"
+  },
+  {
+    "probe": "push_sum: numpy float initial",
+    "outcome": "raised",
+    "exc": "ValueError",
+    "msg": "Expected a finite numeric vector with magnitude at most 1e9"
+  },
+  {
+    "probe": "push_sum: numpy int64 edges",
+    "outcome": "raised",
+    "exc": "ValueError",
+    "msg": "Invalid directed edge"
+  },
+  {
+    "probe": "connectivity: numpy int64 nodes",
+    "outcome": "raised",
+    "exc": "ValueError",
+    "msg": "Invalid graph input"
+  },
+  {
+    "probe": "connectivity: numpy int64 edge ids",
+    "outcome": "raised",
+    "exc": "ValueError",
+    "msg": "Integer endpoints required"
+  },
+  {
+    "probe": "ramsey: numpy.int64 nodes",
+    "outcome": "raised",
+    "exc": "ValueError",
+    "msg": "Integer nodes required"
+  },
+  {
+    "probe": "causal: numpy int treatment row",
+    "outcome": "raised",
+    "exc": "ValueError",
+    "msg": "binary treatment and finite outcome required"
+  },
+  {
+    "probe": "queue: bool rate",
+    "outcome": "raised",
+    "exc": "ValueError",
+    "msg": "Invalid arrival_rate"
+  },
+  {
+    "probe": "regret: bool payoff (True/False as 1/0)",
+    "outcome": "raised",
+    "exc": "ValueError",
+    "msg": "Expected a finite numeric vector with magnitude at most 1e9"
+  },
+  {
+    "probe": "connectivity: tuple edges",
+    "outcome": "raised",
+    "exc": "ValueError",
+    "msg": "Invalid graph input"
+  },
+  {
+    "probe": "queue: int-string rate",
+    "outcome": "raised",
+    "exc": "ValueError",
+    "msg": "Invalid arrival_rate"
+  },
+  {
+    "probe": "causal: numpy bool assumption flag",
+    "outcome": "accepted",
+    "result": "{'status': 'ABSTAIN', 'reason': 'unsupported assumptions'}"
+  }
+]
